@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Saf: yuzta ish, bitta tartib</title>
+<meta name="description" content="Saf vazifalarni yaratish, tahrirlash, toifalash, muhimligi bo‘yicha saralash va filtrlash uchun ilova. Ro‘yxatdan o‘tish shart emas.">
+<meta name="theme-color" content="#06080d">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="boot">
+<a class="skip" href="#ilova">Ilovaga o‘tish</a>
+
+<div class="ld" id="ld" aria-hidden="true"><div class="ld__r"><i></i><i></i><i></i></div><b id="ldn">0</b></div>
+
+<div class="bg" aria-hidden="true"><i class="bl bl1"></i><i class="bl bl2"></i><i class="bl bl3"></i><i class="dt" id="dt"></i><i class="gr" id="gr"></i></div>
+
+<div class="hl" id="hl"><h1><span class="ln" id="l1"><span>Yuzta ish.</span></span><span class="ln" id="l2"><span class="gt">Bitta tartib.</span></span></h1></div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Saf, bosh sahifa"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="17" fill="#0b0f18" stroke="#2a3346" stroke-width="2"/><g transform="translate(7 0) skewX(-12)"><rect x="12" y="14" width="39" height="10" rx="4" fill="#c6ff3d"/><rect x="12" y="27" width="28" height="10" rx="4" fill="#27e0ff"/><rect x="12" y="40" width="17" height="10" rx="4" fill="#7c5cff"/></g></svg><b>Saf</b></a>
+  <nav class="nav__l" id="links" aria-label="Asosiy">
+    <a href="#ilova">Ilova</a><a href="#toifalar">Toifalar</a><a href="#muhimlik">Muhimlik</a><a href="#tezkor">Tezkor yozish</a><a href="#statistika">Statistika</a><a href="#savollar">Savollar</a>
+    <i class="nav__u" id="navu"></i>
+  </nav>
+  <div class="nav__r">
+    <a class="pct" href="#statistika"><i id="ring"></i><span><b id="pct">0%</b> <em>tayyor</em></span></a>
+    <a class="btn btn--s" href="#ilova">Boshlash</a>
+    <button class="bg-b" id="bgb" aria-label="Menyu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+<section class="st" id="top">
+  <div class="st__s">
+    <div class="hu" id="hu">
+      <a class="hu__p" href="#ilova"><i></i><span id="today">Bugungi ishlar tayyor</span></a>
+      <div class="hu__b">
+        <p>Vazifani yozing, toifasini tanlang, muhimini oldinga qo‘ying. Hammasi brauzeringizda saqlanadi, ro‘yxatdan o‘tish shart emas.</p>
+        <div><a class="btn" href="#ilova">Ilovani ochish<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="btn btn--g" id="how">Qanday ishlaydi</button></div>
+      </div>
+      <span class="cue" id="cue"><i></i>Pastga suring</span>
+    </div>
+    <div class="cp" data-a=".215" data-b=".375"><h2>Hammasi miyada aylanadi.</h2><p>Hisobot, dori, to‘lov, imtihon. Yozilmagan ish doim orqangizdan ergashib yuradi.</p></div>
+    <div class="cp" data-a=".46" data-b=".595"><h2>Toifalang.</h2><p>Ish, shaxsiy, o‘qish, sog‘liq, moliya. Har biri o‘z rangida, o‘z qatorida.</p></div>
+    <div class="cp" data-a=".66" data-b=".775"><h2>Muhimini oldinga chiqaring.</h2><p>To‘rt daraja bor. Shoshilinchi birinchi ko‘rinadi, qolgani navbatini kutadi.</p></div>
+    <div class="cp" data-a=".84" data-b=".96"><h2>Qolganini yashiring.</h2><p>Bitta filtr bosasiz va ekranda faqat bugungi ishlar qoladi.</p></div>
+  </div>
+</section>
+
+<section class="ap" id="ilova">
+  <div class="hd"><h2>Endi o‘zingiz sinang.</h2><p>Bu ko‘rgazma emas, ishlaydigan ilova. Yozgan narsangiz shu brauzerda qoladi.</p></div>
+  <div class="ap__p"><div class="app" id="app">
+    <aside class="sd">
+      <div class="sd__g" id="lists"></div>
+      <div class="sd__h"><span>Toifalar</span><button class="ic" id="addcat" aria-label="Toifa qo‘shish" title="Toifa qo‘shish"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div>
+      <div class="sd__g" id="cats"></div>
+      <div class="sd__f"><div class="sd__b"><i id="sdbar"></i></div><span id="sdtxt"></span></div>
+    </aside>
+    <div class="mn">
+      <div class="tb">
+        <div class="tb__t"><h3 id="vt">Hammasi</h3><span id="vc"></span></div>
+        <label class="sr"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Qidirish" aria-label="Vazifalarni qidirish" autocomplete="off"><kbd>/</kbd></label>
+        <div class="sg" id="view" role="group" aria-label="Ko‘rinish"><button data-v="list" aria-pressed="true">Ro‘yxat</button><button data-v="board" aria-pressed="false">Doska</button><i></i></div>
+      </div>
+      <form class="qa" id="qa" autocomplete="off"><span class="qa__p"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><input id="qi" maxlength="160" placeholder="Yangi vazifa: ertaga hisobot topshirish #ish !yuqori" aria-label="Yangi vazifa"><div class="qa__c" id="qc"></div><button class="btn btn--s" type="submit">Qo‘shish</button></form>
+      <div class="fl">
+        <div class="fl__p" id="pf" role="group" aria-label="Muhimlik bo‘yicha filtr"></div>
+        <button class="fl__x" id="fx" hidden>Filtrni tozalash</button>
+        <label class="so"><span>Saralash</span><select id="so"><option value="pri">Muhimligi</option><option value="due">Muddati</option><option value="new">Yangi qo‘shilgani</option><option value="az">Alifbo</option></select></label>
+      </div>
+      <div class="ls" id="ls"></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="gl" id="toifalar">
+  <div class="gl__s"><div class="gl__t" id="track">
+      <div class="gl__i"><h2>Hayotingizning besh tomoni. Besh rang.</h2><p>Har bir toifaning o‘z rangi bor, shuning uchun ro‘yxatga bir qarashda kuningiz nimaga ketayotganini ko‘rasiz.</p></div>
+      <article class="pn" data-cat="ish">
+        <div class="pn__m"><img src="img/ish-1600.webp" srcset="img/ish-1600.webp 1600w, img/ish-3840.webp 3840w" sizes="(max-width:800px) 180vw, 96vw" width="3840" height="2160" alt="Qorong‘i shahar bloklari orasida yonib turgan havorang ustunlar" loading="lazy" decoding="async"></div>
+        <div class="pn__t"><h3>Ish</h3><p>Hisobotlar, uchrashuvlar, mijozlar. Muddati bor har bir narsa shu yerda turadi.</p></div>
+        <div class="pn__b"><span class="pn__n"><b data-count="ish">0</b> ta ochiq vazifa</span><button class="btn btn--g" data-open="ish">Vazifalarni ko‘rish</button></div>
+      </article>
+      <article class="pn" data-cat="shaxsiy">
+        <div class="pn__m"><img src="img/shaxsiy-1600.webp" srcset="img/shaxsiy-1600.webp 1600w, img/shaxsiy-3840.webp 3840w" sizes="(max-width:800px) 180vw, 96vw" width="3840" height="2160" alt="Binafsha va qora yaltiroq sharlar" loading="lazy" decoding="async"></div>
+        <div class="pn__t"><h3>Shaxsiy</h3><p>Tug‘ilgan kun, ta’mir, ota-onaga qo‘ng‘iroq. Kalendarga sig‘maydigan ishlar.</p></div>
+        <div class="pn__b"><span class="pn__n"><b data-count="shaxsiy">0</b> ta ochiq vazifa</span><button class="btn btn--g" data-open="shaxsiy">Vazifalarni ko‘rish</button></div>
+      </article>
+      <article class="pn" data-cat="oqish">
+        <div class="pn__m"><img src="img/oqish-1600.webp" srcset="img/oqish-1600.webp 1600w, img/oqish-3840.webp 3840w" sizes="(max-width:800px) 180vw, 96vw" width="3840" height="2160" alt="Spiral bo‘lib taxlangan sariq va to‘q kitob varaqlari" loading="lazy" decoding="async"></div>
+        <div class="pn__t"><h3>O‘qish</h3><p>Kitob, kurs, imtihon. Katta maqsadni kichik qadamlarga bo‘ling.</p></div>
+        <div class="pn__b"><span class="pn__n"><b data-count="oqish">0</b> ta ochiq vazifa</span><button class="btn btn--g" data-open="oqish">Vazifalarni ko‘rish</button></div>
+      </article>
+      <article class="pn" data-cat="sogliq">
+        <div class="pn__m"><img src="img/sogliq-1600.webp" srcset="img/sogliq-1600.webp 1600w, img/sogliq-3840.webp 3840w" sizes="(max-width:800px) 180vw, 96vw" width="3840" height="2160" alt="To‘lqin shaklida turgan yashil ustunchalar" loading="lazy" decoding="async"></div>
+        <div class="pn__t"><h3>Sog‘liq</h3><p>Mashg‘ulot, uyqu, shifokor. O‘zingizga bergan va’dani ham ro‘yxatga kiriting.</p></div>
+        <div class="pn__b"><span class="pn__n"><b data-count="sogliq">0</b> ta ochiq vazifa</span><button class="btn btn--g" data-open="sogliq">Vazifalarni ko‘rish</button></div>
+      </article>
+      <article class="pn" data-cat="moliya">
+        <div class="pn__m"><img src="img/moliya-1600.webp" srcset="img/moliya-1600.webp 1600w, img/moliya-3840.webp 3840w" sizes="(max-width:800px) 180vw, 96vw" width="3840" height="2160" alt="Ustma-ust taxlangan pushti tangalar" loading="lazy" decoding="async"></div>
+        <div class="pn__t"><h3>Moliya</h3><p>To‘lov, qarz, jamg‘arma. Muddati o‘tgani qizil bo‘lib ko‘rinadi.</p></div>
+        <div class="pn__b"><span class="pn__n"><b data-count="moliya">0</b> ta ochiq vazifa</span><button class="btn btn--g" data-open="moliya">Vazifalarni ko‘rish</button></div>
+      </article>
+  </div><div class="gl__b"><i id="glb"></i></div></div>
+</section>
+
+<section class="mh" id="muhimlik">
+  <div class="mh__s"><div class="mh__l"><h2>Nimadan boshlash kerak?</h2><ol><li class="lv" data-p="3"><h3>Shoshilinch</h3><p>Bugun qilinmasa, ertaga muammo bo‘ladi. Ro‘yxatning eng tepasida turadi va yashirinmaydi.</p></li><li class="lv" data-p="2"><h3>Yuqori</h3><p>Shu hafta ichida tugashi kerak. Shoshilinchlar tugagach, navbat shularga keladi.</p></li><li class="lv" data-p="1"><h3>O‘rta</h3><p>Kerakli, lekin kutishi mumkin. Bo‘sh vaqt chiqqanda oling.</p></li><li class="lv" data-p="0"><h3>Past</h3><p>Yodda tursa bas. Boshingizni band qilmaydi, yo‘qolib ham ketmaydi.</p></li></ol></div></div>
+</section>
+
+<section class="tz" id="tezkor">
+  <div class="tz__in">
+    <h2>Gapirgandek yozing.</h2>
+    <p>Sana, toifa va muhimlikni Saf matndan o‘zi ajratib oladi.</p>
+    <form class="bi" id="bi" autocomplete="off"><div class="bi__w"><div class="bi__h" id="bh" aria-hidden="true"></div><input id="bx" maxlength="160" aria-label="Vazifani tezkor yozish" spellcheck="false"></div><button class="btn" type="submit">Qo‘shish</button></form>
+    <div class="bi__o" id="bo" aria-live="polite"></div>
+    <dl class="ky"><div><dt><kbd>N</kbd></dt><dd>Yangi vazifa</dd></div><div><dt><kbd>/</kbd></dt><dd>Qidirish</dd></div><div><dt><kbd>Ctrl</kbd><kbd>Z</kbd></dt><dd>Qaytarish</dd></div><div><dt><kbd>Esc</kbd></dt><dd>Yopish</dd></div></dl>
+  </div>
+</section>
+
+<section class="sx" id="statistika">
+  <div class="sx__s"><div class="sx__l">
+    <h2>Ishlaringiz shunday ko‘rinadi.</h2>
+    <p>Har bir plita ilovangizdagi ochiq vazifani bildiradi. Yangisini qo‘shsangiz, ustun o‘sadi.</p>
+    <ul class="lg" id="lg"></ul>
+    <div class="sx__n"><div><b id="n1">0</b><span>ochiq</span></div><div><b id="n2">0</b><span>bajarilgan</span></div><div><b id="n3">0</b><span>muddati o‘tgan</span></div></div>
+  </div></div>
+</section>
+
+<section class="sv" id="savollar">
+  <h2>Savollar</h2>
+  <div class="sv__l"><details class="fq"><summary><span>Vazifalarim qayerda saqlanadi?</span><i></i></summary><div class="fq__a"><p>Faqat shu brauzerda, qurilmangizning o‘zida. Hech qanday serverga yuborilmaydi. Boshqa qurilmaga o‘tkazish uchun nusxani yuklab olib, u yerda oching.</p></div></details><details class="fq"><summary><span>Adashib o‘chirib yuborsam nima bo‘ladi?</span><i></i></summary><div class="fq__a"><p>Ekranning pastida «Qaytarish» tugmasi chiqadi. Ctrl+Z (Mac’da ⌘Z) ham ishlaydi, oxirgi 40 ta o‘zgarish eslab qolinadi.</p></div></details><details class="fq"><summary><span>O‘zimning toifamni qo‘sha olamanmi?</span><i></i></summary><div class="fq__a"><p>Ha. Ilovaning chap tomonida «Toifa qo‘shish»ni bosing, nom yozing va rang tanlang. Toifani keyin o‘zgartirish yoki o‘chirish ham mumkin.</p></div></details><details class="fq"><summary><span>Telefonda ham ishlaydimi?</span><i></i></summary><div class="fq__a"><p>Ha. Ro‘yxat, filtr, tahrirlash va doska telefonga moslashgan. Doskada kartani bir lahza bosib turing, keyin boshqa ustunga olib o‘ting.</p></div></details><details class="fq"><summary><span>Pul to‘lash yoki ro‘yxatdan o‘tish kerakmi?</span><i></i></summary><div class="fq__a"><p>Yo‘q. Sahifani ochasiz va yozishni boshlaysiz.</p></div></details></div>
+</section>
+
+<section class="ct" id="boshlash">
+  <div class="ct__in"><h2>Birinchi vazifani yozing.</h2><a class="btn btn--l" href="#ilova" data-focus="1">Ilovani ochish<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="ft__m"><img src="img/tun-1600.webp" srcset="img/tun-1600.webp 1600w, img/tun-3840.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" loading="lazy" decoding="async"></div>
+  <div class="ft__g">
+    <div class="ft__a"><a class="brand" href="#top" aria-label="Saf, bosh sahifa"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="17" fill="#0b0f18" stroke="#2a3346" stroke-width="2"/><g transform="translate(7 0) skewX(-12)"><rect x="12" y="14" width="39" height="10" rx="4" fill="#c6ff3d"/><rect x="12" y="27" width="28" height="10" rx="4" fill="#27e0ff"/><rect x="12" y="40" width="17" height="10" rx="4" fill="#7c5cff"/></g></svg><b>Saf</b></a><p>Yuzta ishni bitta tartibga keltiradigan vazifalar ilovasi.</p></div>
+    <nav aria-label="Sahifa"><h3>Sahifa</h3><a href="#ilova">Ilova</a><a href="#toifalar">Toifalar</a><a href="#muhimlik">Muhimlik</a></nav>
+    <nav aria-label="Yana"><h3>Yana</h3><a href="#tezkor">Tezkor yozish</a><a href="#statistika">Statistika</a><a href="#savollar">Savollar</a></nav>
+    <div class="ft__d"><h3>Ma’lumotlarim</h3><button id="ex">Nusxani yuklab olish</button><button id="im">Nusxadan tiklash</button><button id="rs">Namunaviy ro‘yxatni qaytarish</button><input id="imf" type="file" accept="application/json,.json" hidden></div>
+  </div>
+  <div class="ft__w" id="ftw" aria-hidden="true"><span>S</span><span>a</span><span>f</span></div>
+  <div class="ft__e"><span>© 2026 Saf</span><a href="#top">Yuqoriga qaytish</a></div>
+</footer>
+
+<dialog class="dr" id="dr" aria-labelledby="drh"><form method="dialog" id="df">
+  <div class="dr__h"><h2 id="drh">Vazifani tahrirlash</h2><button type="button" class="ic" id="dx" aria-label="Yopish"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="dr__b">
+    <label class="fd"><span>Vazifa</span><textarea id="dt1" rows="2" maxlength="160" required></textarea></label>
+    <label class="fd"><span>Izoh</span><textarea id="dn" rows="3" maxlength="1000" placeholder="Tafsilotlar, havolalar"></textarea></label>
+    <fieldset class="fd"><legend>Toifa</legend><div class="ch" id="dc"></div></fieldset>
+    <fieldset class="fd"><legend>Muhimlik</legend><div class="ch" id="dp"></div></fieldset>
+    <fieldset class="fd"><legend>Holat</legend><div class="ch" id="dst"></div></fieldset>
+    <fieldset class="fd"><legend>Muddat</legend><div class="dd"><input type="date" id="dd" aria-label="Muddat"><button type="button" data-d="0">Bugun</button><button type="button" data-d="1">Ertaga</button><button type="button" data-d="7">Bir hafta</button><button type="button" data-d="x">Muddatsiz</button></div></fieldset>
+    <fieldset class="fd"><legend>Kichik qadamlar</legend><div id="dsb"></div><input id="dsi" maxlength="120" placeholder="Qadam yozib, Enter bosing" aria-label="Yangi qadam"></fieldset>
+  </div>
+  <div class="dr__f"><button type="button" class="btn btn--r" id="dl">O‘chirish</button><button type="submit" class="btn">Saqlash</button></div>
+</form></dialog>
+
+<dialog class="md" id="cd" aria-labelledby="cdh"><form method="dialog" id="cf">
+  <h2 id="cdh">Yangi toifa</h2>
+  <label class="fd"><span>Nomi</span><input id="cn" maxlength="24" required></label>
+  <fieldset class="fd"><legend>Rangi</legend><div class="cl" id="cc"></div></fieldset>
+  <div class="dr__f"><button type="button" class="btn btn--r" id="cx">O‘chirish</button><button type="button" class="btn btn--g" id="cq">Bekor qilish</button><button type="submit" class="btn">Saqlash</button></div>
+</form></dialog>
+
+<div class="ts" id="ts" role="status"><span id="tst"></span><button id="tsb">Qaytarish</button></div>
+<noscript><style>.ld{display:none}.boot .ln>span{transform:none}</style></noscript>
+<script src="script.js"></script>
+</body>
+</html>
